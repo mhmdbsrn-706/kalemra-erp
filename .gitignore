@@ -1,0 +1,22 @@
+# Python ve derleme çıktısı (paketle.bat yeniden üretir)
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Bilgisayara özel dosyalar, yedekler ve bağlantı ayarları
+*.lnk
+*.log
+*.bak
+*.ini
+.claude/
+.vscode/
+.idea/
+
+# Yerel çalışma notları, tasarım taslakları ve deneme görüntüleri
+/TESPIT_RAPORU.md
+/ekran_deneme/
+/Uı/

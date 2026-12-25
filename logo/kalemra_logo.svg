@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- K harfi: gövde bir kalem, kollar kalemin yazdığı iki satır -->
+  <defs>
+    <linearGradient id="govde" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="ust" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="alt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#govde)" d="M64 72a40 40 0 0 1 40-40h32a40 40 0 0 1 40 40v284H64z"/>
+  <path fill="#f59e0b" d="M64 380h112l-46 92a11 11 0 0 1-20 0z"/>
+  <path fill="url(#ust)" d="M204 244 338 44a26 26 0 0 1 22-12h84a14 14 0 0 1 12 22L328 244z"/>
+  <path fill="url(#alt)" d="M204 268h124l128 190a14 14 0 0 1-12 22h-84a26 26 0 0 1-22-12z"/>
+</svg>
